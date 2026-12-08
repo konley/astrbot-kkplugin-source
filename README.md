@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/konley/astrbot-kkplugin-source/main/plugin_sou
 
 ---
 
-🔄 共 **20** 个插件 | 更新于 **2026-12-07**
+🔄 共 **20** 个插件 | 更新于 **2026-12-08**
 
 | 图标 | 插件信息 |
 |:----:|:--------|
